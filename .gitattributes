@@ -1,0 +1,26 @@
+# 统一换行，避免 Windows 工作副本把 CRLF 提进仓库
+* text=auto
+
+*.c      text eol=lf
+*.h      text eol=lf
+*.md     text eol=lf
+*.py     text eol=lf
+*.kt     text eol=lf
+*.xml    text eol=lf
+*.yml    text eol=lf
+
+# Keil 工程与烧录文件保持 CRLF（Windows 工具链习惯）
+*.uvprojx text eol=crlf
+*.uvoptx  text eol=crlf
+*.sct     text eol=crlf
+*.s       text eol=crlf
+*.hex     text eol=crlf
+
+# 二进制，禁止换行转换
+*.bin  binary
+*.apk  binary
+*.pdf  binary
+*.docx binary
+*.jpg  binary
+*.jpeg binary
+*.png  binary

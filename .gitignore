@@ -1,0 +1,27 @@
+# Keil / MDK 编译产物
+firmware/**/Objects/
+firmware/**/Listings/
+firmware/**/build/
+firmware/**/*.uvguix.*
+firmware/**/*.bak
+firmware/**/*.bak2
+firmware/**/*.scvd
+firmware/**/JLinkLog.txt
+firmware/**/JLinkSettings.ini
+firmware/**/Flash/*.FLM
+
+# 编译日志
+*.log
+*.build_log.htm
+
+# Python
+__pycache__/
+*.py[cod]
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+desktop.ini
+.DS_Store

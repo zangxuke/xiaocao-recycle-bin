@@ -1,0 +1,13 @@
+; STM32F103C8T6: 64KB Flash, 20KB SRAM.
+; The last 8KB of Flash (0x0800E000) is reserved for parameters.
+
+LR_IROM1 0x08000000 0x0000E000  {
+  ER_IROM1 0x08000000 0x0000E000  {
+   *.o (RESET, +First)
+   *(InRoot$$Sections)
+   .ANY (+RO)
+  }
+  RW_IRAM1 0x20000000 0x00005000  {
+   .ANY (+RW +ZI)
+  }
+}
